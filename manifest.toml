@@ -7,7 +7,7 @@ name = "PureBlog"
 description.en = "Blogging platform, designed for personal use"
 description.fr = "Plateforme de blog, conçue pour un usage personnel"
 
-version = "3.9.6~ynh1"
+version = "3.9.7~ynh1"
 
 maintainers = ["eric_G"]
 
@@ -44,8 +44,8 @@ ram.runtime = "50M"
     [resources.sources]
 
     [resources.sources.main]
-    url = "https://github.com/kevquirk/pureblog/archive/refs/tags/v3.9.6.tar.gz"
-    sha256 = "753a230b8cbdc930704e83d949f4ca6e1185a98f9f2d845cf9762082d3e72296"
+    url = "https://github.com/kevquirk/pureblog/archive/refs/tags/v3.9.7.tar.gz"
+    sha256 = "708cfe9817a85aae4737affcaf690fcde4212116c27b3d17e712e13333e6ef77"
 
     autoupdate.strategy = "latest_github_release"
 
